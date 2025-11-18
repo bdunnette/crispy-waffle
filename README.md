@@ -1,5 +1,6 @@
 # Xeus-Lite demo
 
+[![Build and Deploy](https://github.com/bdunnette/crispy-waffle/actions/workflows/deploy.yml/badge.svg)](https://github.com/bdunnette/crispy-waffle/actions/workflows/deploy.yml)
 [![lite-badge](https://jupyterlite.rtfd.io/en/latest/_static/badge.svg)](https://jupyterlite.github.io/xeus-lite-demo/notebooks/?path=demo.ipynb)
 
 This GitHub template allows you to create deployments of JupyterLite with a custom set of conda packages.
